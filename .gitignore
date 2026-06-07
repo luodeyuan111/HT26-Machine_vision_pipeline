@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights (keep directory structure, ignore large files)
+*.pth
+*.pt
+*.ckpt
+*.weights
+*.onnx
+
+# Datasets / outputs
+data/*
+!data/.gitkeep
+
+# Logs
+*.log
+wget-log*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# External dependencies (clone manually, see README)
+models/monodepth2/
+models/RAFT/
+
+# RAFT alt-cuda build
+models/RAFT/alt_cuda_corr/build/
+models/RAFT/alt_cuda_corr/*.so
+
+# Firmware (not part of this pure vision pipeline)
+firmware/
